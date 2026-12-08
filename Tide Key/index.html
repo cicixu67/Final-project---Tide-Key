@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tide Keys</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <a class="wordmark" href="#">tide<span>keys</span></a>
+        <nav><a href="#about">About</a><a href="#instrument">Play</a></nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-copy">
+                <p class="eyebrow">AN INTERACTIVE SOUND EXPERIMENT</p>
+                <h1>Listen to the<br><em>movement</em><br>of water.</h1>
+                <p class="intro">Tide Keys is a small instrument inspired by the ocean. Use the sounds and notes to make your own changing rhythm.</p>
+                <a class="try-link" href="#instrument">TRY IT YOURSELF <span>↓</span></a>
+            </div>
+            <div class="hero-photo">
+                <img src="ocean-photo.webp" alt="Blue ocean water with small rolling waves">
+                <span>WATER STUDY / 01</span>
+            </div>
+        </section>
+
+        <section class="about" id="about">
+            <div>
+                <p class="eyebrow">ABOUT THE INSTRUMENT</p>
+                <h2>Turn a sound<br>into a rhythm.</h2>
+            </div>
+            <div class="about-copy">
+                <p>This instrument is based on the sounds and movement of water. Each key plays a real flute recording. You can play with your mouse or use the matching keys on your keyboard.</p>
+                <p>Try different orders and rhythms. There is no fixed melody to follow — the idea is to explore how a few sounds can become your own composition.</p>
+                <div class="keyboard-guide">
+                    <span>KEYBOARD CONTROLS</span>
+                    <strong>A&nbsp; S&nbsp; D&nbsp; F&nbsp;&nbsp; J&nbsp; K&nbsp; L&nbsp; ;</strong>
+                </div>
+            </div>
+        </section>
+
+        <section class="how">
+            <p class="eyebrow">HOW TO PLAY</p>
+            <div class="how-items">
+                <div><span>01</span><h3>Choose a note</h3><p>Click one of the eight drops, or press its letter on your keyboard.</p></div>
+                <div><span>02</span><h3>Listen</h3><p>Each drop plays a different recorded flute note, from low to high.</p></div>
+                <div><span>03</span><h3>Experiment</h3><p>Play notes in any order and build a rhythm of your own.</p></div>
+            </div>
+        </section>
+
+        <section class="play-section" id="instrument">
+            <div class="play-heading">
+                <div><p class="eyebrow">YOUR TURN</p><h2>Play the drops.</h2><p>Click the shapes or use your keyboard.</p></div>
+                <div class="play-actions"><span id="status">READY TO PLAY</span><button id="clear" type="button">CLEAR NOTES</button></div>
+            </div>
+
+            <div class="instrument">
+                <div class="drops">
+                    <button class="drop drop-1" data-note="0" type="button"><span>A</span><b>C</b></button>
+                    <button class="drop drop-2" data-note="1" type="button"><span>S</span><b>D</b></button>
+                    <button class="drop drop-3" data-note="2" type="button"><span>D</span><b>E</b></button>
+                    <button class="drop drop-4" data-note="3" type="button"><span>F</span><b>G</b></button>
+                    <button class="drop drop-5" data-note="4" type="button"><span>J</span><b>A</b></button>
+                    <button class="drop drop-6" data-note="5" type="button"><span>K</span><b>B</b></button>
+                    <button class="drop drop-7" data-note="6" type="button"><span>L</span><b>C</b></button>
+                    <button class="drop drop-8" data-note="7" type="button"><span>;</span><b>D</b></button>
+                </div>
+                <div class="instrument-bottom">
+                    <span>LOW</span>
+                    <label>VOLUME <input id="volume" type="range" min="0" max="100" value="45"></label>
+                    <span>HIGH</span>
+                </div>
+            </div>
+            <div class="history"><span>YOUR NOTES</span><div id="history-list"><i>Your notes will appear here.</i></div></div>
+        </section>
+
+        <footer><p>Make your own music!</p><span>TIDE KEYS / INTERACTIVE INSTRUMENT<br>Flute samples: Philharmonia Orchestra</span></footer>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

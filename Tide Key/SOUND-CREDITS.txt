@@ -1,0 +1,3 @@
+Flute sound samples: Philharmonia Orchestra Sound Samples.
+The website uses the C5, D5, E5, F5, G5, A5, B5 and C6 flute recordings.
+Please retain this credit when sharing the project and follow the provider's current sample-use terms.
